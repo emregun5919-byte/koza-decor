@@ -1540,7 +1540,7 @@ dialog.legal::backdrop{background:rgba(27,26,24,.7);backdrop-filter:blur(4px)}
         créez un formulaire sur https://formspree.io ou https://formsubmit.co
         puis remplacez la logique JS par :
           <form action="https://formspree.io/f/VOTRE_ID" method="POST"> …
-        (ou action="https://formsubmit.co/tuncay_gun19@hotmail.fr")
+        (ou action="https://formsubmit.co/onur_eray@hotmail.fr")
       -->
       <form class="rdv-form reveal reveal-d1" id="rdvForm" novalidate>
         <div id="formFields">
@@ -1607,7 +1607,7 @@ dialog.legal::backdrop{background:rgba(27,26,24,.7);backdrop-filter:blur(4px)}
               Envoyer ma demande
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></svg>
             </button>
-            <p class="form-note">L’envoi ouvre votre messagerie avec la demande pré-remplie, adressée à tuncay_gun19@hotmail.fr — aucune donnée n’est stockée sur ce site.</p>
+            <p class="form-note">L’envoi ouvre votre messagerie avec la demande pré-remplie, adressée à onur_eray@hotmail.fr — aucune donnée n’est stockée sur ce site.</p>
           </div>
         </div>
         <div class="form-success" id="formSuccess" role="status">
@@ -1618,7 +1618,7 @@ dialog.legal::backdrop{background:rgba(27,26,24,.7);backdrop-filter:blur(4px)}
           <p>Votre messagerie vient de s’ouvrir avec le récapitulatif complet : il ne reste qu’à cliquer sur «&nbsp;Envoyer&nbsp;». Si rien ne s’est ouvert, contactez-nous directement.</p>
           <div style="display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap">
             <a class="btn btn-dark" href="tel:+33675588235">Appeler le 06 75 58 82 35</a>
-            <a class="btn btn-ghost-dark" href="mailto:tuncay_gun19@hotmail.fr">Écrire un email</a>
+            <a class="btn btn-ghost-dark" href="mailto:onur_eray@hotmail.fr">Écrire un email</a>
           </div>
         </div>
       </form>
@@ -2180,7 +2180,7 @@ form.addEventListener("submit", e => {
   if (recapText) lines.push("", "--- Mon métrage (simulateur) ---", recapText);
   lines.push("", "Merci de me confirmer ce rendez-vous.", "Cordialement,", v("#fNom"));
   const subject = "Demande de RDV — " + v("#fNom") + " (" + v("#fVille") + ")";
-  window.location.href = "mailto:tuncay_gun19@hotmail.fr?subject=" +
+  window.location.href = "mailto:onur_eray@hotmail.fr?subject=" +
     encodeURIComponent(subject) + "&body=" + encodeURIComponent(lines.join("\n"));
   $("#formFields").style.display = "none";
   $("#formSuccess").classList.add("show");
